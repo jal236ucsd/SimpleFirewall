@@ -66,8 +66,8 @@ The purpose of this project is to understand how firewalls inspect network traff
 - [x] Initialize local Git repository.
 - [x] Create remote GitHub repository.
 - [x] Configure GitHub authentication.
-- [ ] Verify tools and dependencies.
-- [ ] Finalize project documentation.
+- [x] Verify tools and dependencies.
+- [x] Finalize project documentation.
 
 ### Phase 2 — Networking Fundamentals
 
@@ -131,8 +131,8 @@ SimpleFirewall is not intended to replace a production firewall.
 
 ## Project Status
 
-**Current phase:** Environment Preparation
+**Current phase:** Networking Fundamentals
 
-**Development status:** In progress
+**Development status:** Environmental preparation complete.
 
 This repository documents the development process, technical concepts, implementation decisions, and lessons learned throughout the project.
