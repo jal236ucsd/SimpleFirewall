@@ -71,18 +71,18 @@ The purpose of this project is to understand how firewalls inspect network traff
 
 ### Phase 2 — Networking Fundamentals
 
-- [ ] Understand the TCP/IP model.
-- [ ] Understand network packet structures.
-- [ ] Learn IP addressing and ports.
-- [ ] Understand TCP, UDP, and ICMP.
-- [ ] Understand firewall filtering decisions.
+- [X] Understand the TCP/IP model.
+- [X] Understand network packet structures.
+- [X] Learn IP addressing and ports.
+- [X] Understand TCP, UDP, and ICMP.
+- [X] Understand firewall filtering decisions.
 
 ### Phase 3 — Packet Inspection
 
-- [ ] Learn Scapy fundamentals.
-- [ ] Create synthetic network packets.
-- [ ] Extract packet header information.
-- [ ] Identify network protocols.
+- [X] Learn Scapy fundamentals.
+- [X] Create synthetic network packets.
+- [X] Extract packet header information.
+- [X] Identify network protocols.
 
 ### Phase 4 — Firewall Rule Engine
 
@@ -129,10 +129,23 @@ The initial implementation will use synthetic packets to test filtering logic wi
 
 SimpleFirewall is not intended to replace a production firewall.
 
+### Packet Inspection
+
+Implemented a reusable packet-parsing function using Python and Scapy.
+
+- Extracts IPv4 source and destination addresses.
+- Identifies TCP, UDP, and ICMP protocols.
+- Extracts TCP and UDP port numbers.
+- Handles missing port fields in ICMP packets.
+- Rejects non-IPv4 packets and unsupported protocols.
+- Returns a consistent dictionary for firewall rule evaluation.
+
+All five planned manual tests passed using synthetic packets without transmitting network traffic.
+
 ## Project Status
 
-**Current phase:** Networking Fundamentals
+**Current phase:** Firewall Rule Engine
 
-**Development status:** Environmental preparation complete.
+**Development status:** Packet parser implemented and manually tested.
 
 This repository documents the development process, technical concepts, implementation decisions, and lessons learned throughout the project.
